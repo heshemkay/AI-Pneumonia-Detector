@@ -1,0 +1,4 @@
+gradio
+densenet-121
+pillow
+torch --index-url https://pytorch.org
